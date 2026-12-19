@@ -29,7 +29,7 @@ something that keeps running after I walk away.
 
 | | What it does |
 |---|---|
-| [Across the Universe](https://github.com/ArbitrageCode/across-the-universe) | My TV, when nobody's watching |
+| Across the Universe | My TV, when nobody's watching |
 | [calcroofcost.com](https://calcroofcost.com) | What a new roof costs, by material, pitch and state |
 | [usapaycheckcalculator.com](https://usapaycheckcalculator.com) | What lands in your account after tax |
 | [calculateuaegratuity.com](https://calculateuaegratuity.com) | What the UAE owes you when you leave a job |
