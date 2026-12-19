@@ -1,41 +1,41 @@
 # Rutuj Sawakhande
 
-I build sites that answer one complex question each.
+Work ate my time for astrophysics and philosophy. I could let them go,
+or bring them closer.
 
-Three domains are live. Twenty-eight pages across them, every one written to rank for a query someone types when they need a number and can't get it anywhere else.
+So I taught my TV to do it for me. Now, whenever the living room goes
+quiet, Hubble and Webb fill the wall, Nietzsche and Rumi drift through,
+and today's headlines fall like rain and disappear. I don't sit down to
+study anymore. It finds me.
 
-Build 1 was a single page: one URL, one calculation, ship it. Build 2 restructured into hub and spoke, so a roof cost hub feeds four related calculators and five explainer posts off the same domain authority. Build 3 kept that shape and automated the skeleton first: templates, routing, and config generated before I touched a word of content. That cut build time 60-65%.
+That's how most of my projects start. Something bores me, eats my time,
+or makes no sense, and I can't leave it alone.
 
-Astro, Tailwind, TypeScript, Cloudflare Pages. Same stack every time, because the interesting problem is never the stack.
-On my own time I ship these sites and build agents that take the repetitive parts of my work and do them without me.
+- **I got tired of repeating the same work every day,** so I build AI
+  agents that do the repetitive parts without me.
+- **I noticed people searching for a number they couldn't find anywhere,**
+  so I built sites that answer exactly one question each. Three are live.
 
-## Sites
+By day I work in digital payments. The rest of the time I'm building
+something that keeps running after I walk away.
 
-| Domain | Question it answers |
-|--------|---------------------|
-| [calcroofcost.com](https://calcroofcost.com) | What does a roof replacement cost, by material, pitch, and state |
-| [usapaycheckcalculator.com](https://usapaycheckcalculator.com) | What lands in your account after federal, state, and city tax |
-| [calculateuaegratuity.com](https://calculateuaegratuity.com) | What the UAE owes you at end of service under Decree-Law 33 of 2021 |
+## Things that run without me
 
-## What each build taught me
+| | What it does |
+|---|---|
+| [Across the Universe](https://github.com/ArbitrageCode/across-the-universe) | My TV, when nobody's watching |
+| [calcroofcost.com](https://calcroofcost.com) | What a new roof costs, by material, pitch and state |
+| [usapaycheckcalculator.com](https://usapaycheckcalculator.com) | What lands in your account after tax |
+| [calculateuaegratuity.com](https://calculateuaegratuity.com) | What the UAE owes you when you leave a job |
 
-**calculateuaegratuity.com** was first. I picked the keyword on search volume and nothing else. It ranks. It earns nothing, because nobody searching a labour-law entitlement is worth money to an advertiser. Every build after it had to clear a CPC floor before I wrote a line.
+## What they taught me
 
-**calcroofcost.com** proved hub and spoke. Nine spokes off one hub beat nine standalone domains on both cost and time to first ranking.
+**A streaming stick with less than a gigabyte of memory** taught me more
+about performance than any laptop. You get 16 milliseconds per frame,
+so a galaxy has to be 20,000 dots, not pixel maths.
 
-**usapaycheckcalculator.com** is the automated build. Saved 60-65% of build time over build 2
+**My first site ranked and earned nothing.** Now I check that an idea is
+worth something before I write a line.
 
-<!--
-**ArbitrageCode/ArbitrageCode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Doing it twice taught me to automate the third.** Generating the
+skeleton first cut my build time by 60–65%.
