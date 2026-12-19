@@ -8,7 +8,11 @@ quiet, Hubble and Webb fill the wall, Nietzsche and Rumi drift through,
 and today's headlines fall like rain and disappear. I don't sit down to
 study anymore. It finds me.
 
-https://github.com/user-attachments/assets/737edf8d-0c6b-427d-9dfb-dd7bc24f4ac8
+
+
+https://github.com/user-attachments/assets/8157acaa-9579-413c-8e99-5db4e34c3b1c
+
+
 
 That's how most of my projects start. Something bores me, eats my time,
 or makes no sense, and I can't leave it alone.
